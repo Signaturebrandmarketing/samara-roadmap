@@ -1,0 +1,214 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samara Mesier, LCSW — Vision Execution Roadmap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --gold:#C9A961;--gold-bright:#E7C878;--cream:#FAF6EE;--tan:#C9B489;
+    --line:rgba(201,169,97,.22);--card:rgba(201,169,97,.045);
+  }
+  html,body{max-width:100%;overflow-x:hidden}
+  body{
+    background:radial-gradient(125% 78% at 50% -8%, #1c1610 0%, #120e0a 46%, #0a0705 100%);
+    background-attachment:fixed;
+    color:var(--cream);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+    min-height:100vh;
+  }
+  .wrap{
+    width:100%;
+    max-width:720px;
+    margin:0 auto;
+    padding:56px 22px 60px;
+  }
+  .fade{opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.31s}
+  .d4{animation-delay:.44s}.d5{animation-delay:.57s}.d6{animation-delay:.7s}.d7{animation-delay:.83s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+
+  /* Header */
+  .eyebrow{
+    display:flex;align-items:center;gap:12px;
+    font-size:11px;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--gold);font-weight:600;margin-bottom:22px;
+  }
+  .eyebrow .line{flex:0 0 34px;height:1px;background:var(--gold);opacity:.7}
+  .title{
+    font-family:'Playfair Display',serif;font-weight:700;
+    font-size:clamp(34px,9vw,52px);line-height:1.04;letter-spacing:-.5px;
+    color:var(--cream);margin-bottom:18px;
+  }
+  .vision{
+    font-size:clamp(15px,4vw,18px);line-height:1.55;color:var(--tan);
+    font-weight:300;max-width:560px;
+  }
+  .vision b{color:var(--cream);font-weight:500}
+
+  /* Destination strip */
+  .dest{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+    margin:38px 0 8px;
+  }
+  .chip{
+    border:1px solid var(--line);border-radius:14px;
+    background:var(--card);
+    padding:16px 12px;text-align:center;
+  }
+  .chip .big{
+    font-family:'Playfair Display',serif;font-weight:600;
+    font-size:clamp(17px,5vw,23px);color:var(--gold-bright);line-height:1.1;
+  }
+  .chip .lbl{
+    display:block;margin-top:7px;
+    font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--tan);font-weight:500;
+  }
+
+  /* Section heading */
+  .sec-eyebrow{
+    display:flex;align-items:center;gap:12px;
+    font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--gold);font-weight:600;margin:52px 0 20px;
+  }
+  .sec-eyebrow .line{flex:0 0 30px;height:1px;background:var(--gold);opacity:.55}
+
+  /* Phase cards */
+  .phase{
+    position:relative;
+    border:1px solid var(--line);border-radius:18px;
+    background:linear-gradient(180deg,rgba(201,169,97,.06),rgba(201,169,97,.015));
+    padding:24px 22px 22px;
+    margin-bottom:18px;
+    overflow:hidden;
+  }
+  .phase::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(180deg,var(--gold-bright),rgba(201,169,97,0));
+  }
+  .p-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+  .p-num{
+    font-family:'Playfair Display',serif;font-weight:600;
+    font-size:15px;letter-spacing:.14em;color:var(--gold);
+    white-space:nowrap;
+  }
+  .p-title{
+    font-family:'Playfair Display',serif;font-weight:600;
+    font-size:clamp(19px,5.5vw,25px);color:var(--cream);line-height:1.15;
+  }
+  .p-out{
+    font-size:14px;color:var(--tan);font-weight:300;font-style:italic;
+    margin-bottom:18px;line-height:1.5;
+  }
+  ul.checks{list-style:none;display:flex;flex-direction:column;gap:12px}
+  ul.checks li{
+    display:flex;align-items:flex-start;gap:12px;
+    font-size:14.5px;line-height:1.5;color:var(--cream);font-weight:300;
+  }
+  ul.checks li .o{
+    flex:0 0 17px;width:17px;height:17px;border-radius:50%;
+    border:1.5px solid var(--gold);margin-top:2px;opacity:.75;
+  }
+  ul.checks li b{font-weight:500;color:var(--cream)}
+
+  /* On-track note */
+  .track{
+    border:1px solid var(--line);border-radius:16px;
+    background:var(--card);
+    padding:22px 22px;margin-top:8px;text-align:center;
+  }
+  .track .k{
+    font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--gold);font-weight:600;margin-bottom:12px;
+  }
+  .track p{font-size:14px;color:var(--tan);font-weight:300;line-height:1.6;max-width:440px;margin:0 auto}
+  .track p b{color:var(--cream);font-weight:500}
+
+  /* Footer */
+  .foot{
+    margin-top:46px;padding-top:26px;
+    border-top:1px solid var(--line);
+    text-align:center;
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:rgba(250,246,238,.42);line-height:2;
+  }
+  .foot b{color:var(--gold);font-weight:500}
+
+  @media (max-width:420px){
+    .wrap{padding:44px 18px 52px}
+    .dest{gap:8px}
+    .chip{padding:14px 8px;border-radius:12px}
+  }
+</style>
+
+<div class="wrap">
+
+  <!-- HEADER -->
+  <header class="fade d1">
+    <div class="eyebrow"><span class="line"></span>Vision Execution Roadmap</div>
+    <h1 class="title">Samara Mesier,<br>LCSW</h1>
+    <p class="vision">From the counseling grind <b>&rarr;</b> a thriving immigration-evaluation practice &mdash; with your time, and your calm, back in your hands.</p>
+  </header>
+
+  <!-- DESTINATION -->
+  <div class="dest fade d2">
+    <div class="chip"><span class="big">$8&ndash;10K</span><span class="lbl">Per Month</span></div>
+    <div class="chip"><span class="big">2&ndash;5</span><span class="lbl">Evals / Week</span></div>
+    <div class="chip"><span class="big">Time</span><span class="lbl">Freedom</span></div>
+  </div>
+
+  <!-- PHASES -->
+  <div class="sec-eyebrow fade d3"><span class="line"></span>The Path &mdash; Three Phases</div>
+
+  <section class="phase fade d3">
+    <div class="p-head"><span class="p-num">Phase 1</span><span class="p-title">Foundation &amp; Your Own Front Door</span></div>
+    <p class="p-out">Your own front door &mdash; better margin, more control, less platform dependency.</p>
+    <ul class="checks">
+      <li><span class="o"></span><span>Map your full vision into the system &mdash; your Claude <b>&ldquo;second brain.&rdquo;</b></span></li>
+      <li><span class="o"></span><span><b>Rebuild &amp; optimize your Squarespace site</b> to speak to client pain points, not just credentials.</span></li>
+      <li><span class="o"></span><span>Fix intake so leads reach your <b>business inbox</b>, reliably.</span></li>
+      <li><span class="o"></span><span>Build a <b>direct counseling lead path</b> &mdash; less dependent on platforms taking a cut.</span></li>
+    </ul>
+  </section>
+
+  <section class="phase fade d4">
+    <div class="p-head"><span class="p-num">Phase 2</span><span class="p-title">The Immigration-Evaluation Engine</span></div>
+    <p class="p-out">A real revenue engine &mdash; even 2&ndash;3 evals a week moves you toward your number.</p>
+    <ul class="checks">
+      <li><span class="o"></span><span>A dedicated <b>landing page</b> (or two) positioning your hardship-evaluation service.</span></li>
+      <li><span class="o"></span><span><b>Marketing to immigration attorneys &amp; law-school clinics</b> doing this work.</span></li>
+      <li><span class="o"></span><span><b>Systematize the eval write-ups</b> with a HIPAA-aware template &mdash; no starting from scratch.</span></li>
+      <li><span class="o"></span><span><b>Language paths</b> handled for the audiences you serve.</span></li>
+    </ul>
+  </section>
+
+  <section class="phase fade d5">
+    <div class="p-head"><span class="p-num">Phase 3</span><span class="p-title">Your Name, Your Platform</span></div>
+    <p class="p-out">Authority that feeds both businesses &mdash; and room to scale.</p>
+    <ul class="checks">
+      <li><span class="o"></span><span>Reposition your <b>personal brand</b> so you become the trusted face.</span></li>
+      <li><span class="o"></span><span><b>Speaking-engagement positioning</b> &mdash; the DV orgs and platforms you&rsquo;re built for.</span></li>
+      <li><span class="o"></span><span>A simple <b>lead magnet + content presence</b> to pull people in.</span></li>
+      <li><span class="o"></span><span><b>Room to scale</b> &mdash; you becoming the referral source others come through.</span></li>
+    </ul>
+  </section>
+
+  <!-- ON TRACK -->
+  <div class="sec-eyebrow fade d6"><span class="line"></span>How We Stay On Track</div>
+  <div class="track fade d6">
+    <div class="k">No Ambiguity, Ever</div>
+    <p>A <b>live tracker</b> on your phone and computer &middot; a <b>monthly focus session</b> &middot; you always see <b>exactly where we are.</b></p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="foot fade d7">
+    <b>Kenneth Lamor Bridgett</b><br>
+    Signature Branding &amp; Marketing &middot; Wisdom Is Currency
+  </footer>
+
+</div>
